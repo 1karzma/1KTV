@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Dark obsidian frosted-glass banner background -->
+    <path
+        android:fillColor="#0B0F17"
+        android:pathData="M0,0h320v180h-320z" />
+
+    <!-- Subtle top glass sheen -->
+    <path
+        android:fillColor="#14FFFFFF"
+        android:pathData="M0,0h320v72c-80,18 -240,18 -320,0z" />
+
+    <!-- Minimalist glass pill badge -->
+    <path
+        android:fillColor="#1FFFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeColor="#40FFFFFF"
+        android:pathData="M96,52h128a38,38 0 0,1 0,76h-128a38,38 0 0,1 0,-76z" />
+
+    <!-- Live red indicator dot -->
+    <path
+        android:fillColor="#FF3B30"
+        android:pathData="M118,90m-7,0a7,7 0 1,0 14,0a7,7 0 1,0 -14,0" />
+
+    <!-- Stylized "1K" geometric glyphs -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M140,70h8v40h-8zM136,74h12v6h-12z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M158,70h8v40h-8zM166,90l16,-20h10l-16,20l17,20h-10l-17,-20z" />
+    <!-- Subtle "TV" bar accent -->
+    <path
+        android:fillColor="#B3FFFFFF"
+        android:pathData="M198,74h16v5h-6v31h-5v-31h-5z" />
+</vector>
