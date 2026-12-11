@@ -152,7 +152,7 @@ fun ChannelDrawer(
                 )
                 Spacer(modifier = Modifier.width(10.dp))
                 Text(
-                    text = "1KTV",
+                    text = "1K TV",
                     color = GlassPalette.TextPrimary,
                     fontSize = 18.sp,
                     fontWeight = FontWeight.SemiBold,
